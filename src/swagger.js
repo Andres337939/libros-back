@@ -11,14 +11,11 @@ const options = {
     },
     servers: [
       {
-        url: 'http://200.7.102.135:3000',
-        description: 'Servidor local'
+        url: 'http://200.7.102.135:3000'
       }
     ]
   },
-  // 🔥 ruta correcta absoluta
-  apis: [path.join(__dirname, 'routes/*.js')]
+  apis: [path.join(__dirname, 'routes/*.js')] // 🔑 correcto
 };
 
-const swaggerSpec = swaggerJSDoc(options);
-module.exports = swaggerSpec;
+module.exports = swaggerJSDoc(options);
